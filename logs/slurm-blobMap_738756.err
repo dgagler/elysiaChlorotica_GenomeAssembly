@@ -1,0 +1,69 @@
+[M::mm_idx_gen::27.195*1.02] collected minimizers
+[M::mm_idx_gen::28.566*1.46] sorted minimizers
+[M::main::28.572*1.46] loaded/built the index for 14373 target sequence(s)
+[M::mm_mapopt_update::29.696*1.44] mid_occ = 176
+[M::mm_idx_stat] kmer size: 19; skip: 19; is_hpc: 0; #seq: 14373
+[M::mm_idx_stat::30.473*1.43] distinct minimizers: 59747019 (76.51% are singletons); average occurrences: 1.885; average spacing: 9.038; total length: 1017826813
+[M::worker_pipeline::124.386*8.74] mapped 53588 sequences
+[M::worker_pipeline::222.536*10.07] mapped 53605 sequences
+[M::worker_pipeline::331.047*10.62] mapped 53841 sequences
+[M::worker_pipeline::441.738*10.91] mapped 53661 sequences
+[M::worker_pipeline::530.599*11.04] mapped 53846 sequences
+[M::worker_pipeline::623.254*11.15] mapped 53832 sequences
+[M::worker_pipeline::707.309*11.21] mapped 53909 sequences
+[M::worker_pipeline::802.349*11.28] mapped 54034 sequences
+[M::worker_pipeline::924.007*11.29] mapped 53608 sequences
+[M::worker_pipeline::989.085*11.30] mapped 54168 sequences
+[M::worker_pipeline::1076.429*11.34] mapped 54208 sequences
+[M::worker_pipeline::1158.201*11.36] mapped 53954 sequences
+[M::worker_pipeline::1252.647*11.39] mapped 54312 sequences
+[M::worker_pipeline::1339.136*11.41] mapped 54365 sequences
+[M::worker_pipeline::1440.571*11.44] mapped 54341 sequences
+[M::worker_pipeline::1548.014*11.46] mapped 54590 sequences
+[M::worker_pipeline::1693.677*11.46] mapped 55069 sequences
+[M::worker_pipeline::1764.637*11.47] mapped 54719 sequences
+[M::worker_pipeline::1862.437*11.48] mapped 55025 sequences
+[M::worker_pipeline::1954.480*11.49] mapped 55030 sequences
+[M::worker_pipeline::2052.718*11.50] mapped 55229 sequences
+[M::worker_pipeline::2153.043*11.52] mapped 55133 sequences
+[M::worker_pipeline::2246.062*11.52] mapped 55354 sequences
+[M::worker_pipeline::2357.051*11.54] mapped 55505 sequences
+[M::worker_pipeline::2483.352*11.53] mapped 55495 sequences
+[M::worker_pipeline::2556.981*11.53] mapped 55530 sequences
+[M::worker_pipeline::2659.389*11.54] mapped 55838 sequences
+[M::worker_pipeline::2750.665*11.55] mapped 55989 sequences
+[M::worker_pipeline::2853.078*11.55] mapped 55885 sequences
+[M::worker_pipeline::2948.440*11.56] mapped 56052 sequences
+[M::worker_pipeline::3048.237*11.56] mapped 56164 sequences
+[M::worker_pipeline::3146.375*11.57] mapped 56378 sequences
+[M::worker_pipeline::3283.927*11.56] mapped 56307 sequences
+[M::worker_pipeline::3357.928*11.56] mapped 56474 sequences
+[M::worker_pipeline::3454.701*11.57] mapped 56961 sequences
+[M::worker_pipeline::3550.272*11.57] mapped 57170 sequences
+[M::worker_pipeline::3666.083*11.58] mapped 56697 sequences
+[M::worker_pipeline::3773.252*11.58] mapped 57854 sequences
+[M::worker_pipeline::3880.204*11.58] mapped 58091 sequences
+[M::worker_pipeline::4008.602*11.59] mapped 57542 sequences
+[M::worker_pipeline::4150.901*11.58] mapped 58324 sequences
+[M::worker_pipeline::4242.995*11.59] mapped 58257 sequences
+[M::worker_pipeline::4349.617*11.59] mapped 58271 sequences
+[M::worker_pipeline::4460.656*11.60] mapped 58760 sequences
+[M::worker_pipeline::4584.632*11.60] mapped 58733 sequences
+[M::worker_pipeline::4712.210*11.60] mapped 59893 sequences
+[M::worker_pipeline::4848.918*11.61] mapped 59861 sequences
+[M::worker_pipeline::4997.640*11.61] mapped 59564 sequences
+[M::worker_pipeline::5202.723*11.62] mapped 59078 sequences
+[M::worker_pipeline::5478.598*11.63] mapped 57039 sequences
+[M::worker_pipeline::5645.366*11.63] mapped 55868 sequences
+[M::worker_pipeline::5744.670*11.64] mapped 53138 sequences
+[M::worker_pipeline::5836.202*11.64] mapped 53288 sequences
+[M::worker_pipeline::5939.794*11.64] mapped 54039 sequences
+[M::worker_pipeline::6040.294*11.64] mapped 54724 sequences
+[M::worker_pipeline::6138.278*11.64] mapped 55421 sequences
+[M::worker_pipeline::6247.833*11.64] mapped 56671 sequences
+[M::worker_pipeline::6403.608*11.64] mapped 58173 sequences
+[M::worker_pipeline::6479.216*11.64] mapped 29700 sequences
+[M::main] Version: 2.31-r1302
+[M::main] CMD: minimap2 -ax map-hifi -t 12 results/hifiasm/v1/Elysia_chlorotica.asm.bp.p_ctg.fa raw_data/ECAP-11_HiFi_merged.fastq.gz
+[M::main] Real time: 6479.397 sec; CPU: 75431.115 sec; Peak RSS: 12.011 GB
+[bam_sort_core] merging from 7 files and 8 in-memory blocks...

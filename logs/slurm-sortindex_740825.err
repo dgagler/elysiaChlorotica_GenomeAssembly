@@ -1,0 +1,9 @@
+[E::hts_open_format] Failed to open file "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0000.bam" : File exists
+samtools sort: failed to create "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0000.bam": File exists
+[E::hts_open_format] Failed to open file "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0001.bam" : File exists
+samtools sort: failed to create "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0001.bam": File exists
+[E::hts_open_format] Failed to open file "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0002.bam" : File exists
+samtools sort: failed to create "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0002.bam": File exists
+[E::hts_open_format] Failed to open file "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0003.bam" : File exists
+samtools sort: failed to create "results/minimap2/echlr_selfref_aln_sorted_v2.bam.tmp.0003.bam": File exists
+[bam_sort_core] merging from 7 files and 8 in-memory blocks...

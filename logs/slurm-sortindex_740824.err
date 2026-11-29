@@ -1,0 +1,4 @@
+[E::hts_open_format] Failed to open file "/results/minimap2/echlr_selfref_aln_sorted.bam" : No such file or directory
+samtools sort: can't open "/results/minimap2/echlr_selfref_aln_sorted.bam": No such file or directory
+[E::hts_open_format] Failed to open file "results/minimap2/echlr_selfref_aln_sorted_v2.bam" : No such file or directory
+samtools index: failed to open "results/minimap2/echlr_selfref_aln_sorted_v2.bam": No such file or directory

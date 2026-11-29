@@ -1,0 +1,10 @@
+[+] Parsing FASTA - results/hifiasm/v1/Elysia_chlorotica.asm.bp.p_ctg.fa
+[+] Creating nodesDB from genome_cleanup/setup_data/nodes.dmp and genome_cleanup/setup_data/names.dmp
+[+] Parsing tax0 - /nas4/dgagler/2_HIFI_ASSEMBLY/genome_cleanup/blast_out/Echlr_megablast.nt
+[+] Computing taxonomy using taxrule(s) bestsum
+[+] Parsing bam0 - /nas4/dgagler/2_HIFI_ASSEMBLY/results/minimap2/echlr_selfref_aln_sorted_v2.bam
+[+] -> 100.00 (14373/14373) of sequences have reads aligned to them.
+[+] -> 99.81 (4978798/4988335) of reads are mapped.
+[+] Generating data for view
+[+] 	Writing results/blobtools/Echlr_blob_results.echlr_selfref_aln_sorted_v2.bam.cov
+[+] Generating BlobDB and writing to file results/blobtools/Echlr_blob_results.blobDB.json
