@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=minimap2_rerun
+#SBATCH --job-name=minimap2_vlitorea
 #SBATCH --nodes=1
 #SBATCH --cpus-per-task=12
 #SBATCH --mem=24gb
@@ -7,7 +7,7 @@
 #SBATCH --mail-type=ALL
 #SBATCH --mail-user=dgagler@amnh.org 
 #SBATCH --output=logs/slurm-%x_%j.out
-#SBATCH --error=errs/slurm-%x_%j.err
+#SBATCH --error=logs/slurm-%x_%j.err
 
 # source and activate conda environment
 source /nas4/dgagler/conda/etc/profile.d/conda.sh
@@ -18,5 +18,5 @@ cd "$SLURM_SUBMIT_DIR"
 mkdir -p results/minimap2
 
 # align using pac-bio default settings
-minimap2 -ax map-hifi 2019_referenceGenome/GCA_003991915.1/GCA_003991915.1_ElyChl2.0_genomic.fna raw_data/ECAP-11_HiFi_merged.fastq.gz > results/minimap2/Echlr_ECAP-11_2019ref_tuned.aln.sam
+minimap2 -ax map-hifi references/vlitorea_2008/vlitorea_chloroplast_genome.fna raw_data/ECAP-11_HiFi_merged.fastq.gz > results/minimap2/Echlr_2_Vlitorea.aln.sam
 

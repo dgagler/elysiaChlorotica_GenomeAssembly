@@ -1,0 +1,2 @@
+Loading database information.../var/spool/slurmd/job743338/slurm_script: line 33: 2452158 Killed                  kraken2 --db ${db} --threads ${SLURM_CPUS_PER_TASK} --confidence 0.1 --minimum-hit-groups 2 --report "results/kraken2/${name}_kraken2.report" --output "results/kraken2/${name}_kraken2.output" --classified-out "results/kraken2/${name}_classified.fastq" --unclassified-out "results/kraken2/${name}_unclassified.fastq" "${reads}"
+[2026-12-02T13:55:27.678] error: Detected 1 oom_kill event in StepId=743338.batch. Some of the step tasks have been OOM Killed.

@@ -1,0 +1,19 @@
+Searching for miniprot in the path where compleasm.py is located
+Searching for miniprot in the current execution path
+miniprot execute command:
+ /nas4/dgagler/2_HIFI_ASSEMBLY/pkgs/miniprot-0.18-h577a1d6_0/bin/miniprot
+lineage: mollusca_odb12
+hmmsearch execute command:
+ /nas4/dgagler/0_BULK_RNA/envs/compleasm/bin/hmmsearch
+
+S:93.94%, 4153
+D:2.99%, 132
+F:2.01%, 89
+I:0.02%, 1
+M:1.04%, 46
+N:4421
+
+## Download lineage: 0.00(s)
+## Run miniprot: 764.73(s)
+## Analyze miniprot: 396.59(s)
+## Total runtime: 1161.33(s)

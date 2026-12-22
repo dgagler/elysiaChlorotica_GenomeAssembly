@@ -1,0 +1,64 @@
+[M::mp_ntseq_read@3.521*0.80] read 1017826813 bases in 14373 contigs
+[M::mp_idx_build@3.521*0.80] 7966162 blocks
+[M::mp_idx_build@5.690*9.51] collected syncmers
+[M::mp_idx_build@49.582*1.97] 419409021 kmer-block pairs
+[M::mp_mapopt_set_max_intron] set max intron size to 114853
+[M::mp_idx_print_stat] 2369178 distinct k-mers; mean occ of infrequent k-mers: 164.49; 606 frequent k-mers accounting for 29794375 occurrences
+[M::worker_pipeline::73.782*7.01] mapped 562 sequences
+[M::worker_pipeline::96.651*9.61] mapped 790 sequences
+[M::worker_pipeline::113.700*11.39] mapped 917 sequences
+[M::worker_pipeline::131.691*12.53] mapped 1032 sequences
+[M::worker_pipeline::149.488*13.37] mapped 1135 sequences
+[M::worker_pipeline::165.141*14.21] mapped 1227 sequences
+[M::worker_pipeline::180.177*14.81] mapped 1311 sequences
+[M::worker_pipeline::199.065*15.13] mapped 1396 sequences
+[M::worker_pipeline::216.336*15.44] mapped 1475 sequences
+[M::worker_pipeline::232.850*15.83] mapped 1552 sequences
+[M::worker_pipeline::247.254*16.19] mapped 1626 sequences
+[M::worker_pipeline::262.778*16.51] mapped 1706 sequences
+[M::worker_pipeline::278.401*16.80] mapped 1784 sequences
+[M::worker_pipeline::294.341*17.07] mapped 1860 sequences
+[M::worker_pipeline::310.811*17.29] mapped 1941 sequences
+[M::worker_pipeline::327.316*17.50] mapped 2017 sequences
+[M::worker_pipeline::342.418*17.73] mapped 2094 sequences
+[M::worker_pipeline::358.643*17.87] mapped 2167 sequences
+[M::worker_pipeline::373.363*18.08] mapped 2242 sequences
+[M::worker_pipeline::389.412*18.21] mapped 2324 sequences
+[M::worker_pipeline::404.506*18.36] mapped 2406 sequences
+[M::worker_pipeline::421.461*18.48] mapped 2486 sequences
+[M::worker_pipeline::436.684*18.63] mapped 2569 sequences
+[M::worker_pipeline::453.012*18.76] mapped 2654 sequences
+[M::worker_pipeline::467.898*18.88] mapped 2743 sequences
+[M::worker_pipeline::483.541*18.99] mapped 2831 sequences
+[M::worker_pipeline::500.667*19.06] mapped 2925 sequences
+[M::worker_pipeline::517.449*19.16] mapped 3020 sequences
+[M::worker_pipeline::533.339*19.28] mapped 3115 sequences
+[M::worker_pipeline::549.712*19.37] mapped 3216 sequences
+[M::worker_pipeline::565.942*19.46] mapped 3322 sequences
+[M::worker_pipeline::581.908*19.56] mapped 3435 sequences
+[M::worker_pipeline::597.841*19.65] mapped 3548 sequences
+[M::worker_pipeline::613.786*19.73] mapped 3663 sequences
+[M::worker_pipeline::630.105*19.82] mapped 3782 sequences
+[M::worker_pipeline::646.212*19.89] mapped 3911 sequences
+[M::worker_pipeline::663.252*19.97] mapped 4043 sequences
+[M::worker_pipeline::680.804*20.04] mapped 4182 sequences
+[M::worker_pipeline::698.404*20.11] mapped 4330 sequences
+[M::worker_pipeline::715.762*20.18] mapped 4489 sequences
+[M::worker_pipeline::732.676*20.23] mapped 4654 sequences
+[M::worker_pipeline::750.190*20.29] mapped 4834 sequences
+[M::worker_pipeline::767.936*20.36] mapped 5032 sequences
+[M::worker_pipeline::786.713*20.41] mapped 5256 sequences
+[M::worker_pipeline::805.705*20.47] mapped 5503 sequences
+[M::worker_pipeline::824.198*20.54] mapped 5767 sequences
+[M::worker_pipeline::843.601*20.59] mapped 6061 sequences
+[M::worker_pipeline::862.233*20.66] mapped 6398 sequences
+[M::worker_pipeline::882.740*20.72] mapped 6806 sequences
+[M::worker_pipeline::904.231*20.77] mapped 7360 sequences
+[M::worker_pipeline::926.414*20.82] mapped 8070 sequences
+[M::worker_pipeline::949.471*20.87] mapped 8985 sequences
+[M::worker_pipeline::973.251*20.91] mapped 10223 sequences
+[M::worker_pipeline::998.433*20.96] mapped 12773 sequences
+[M::worker_pipeline::1005.952*20.97] mapped 5441 sequences
+[M::main] Version: 0.18-r281
+[M::main] CMD: /nas4/dgagler/2_HIFI_ASSEMBLY/pkgs/miniprot-0.18-h577a1d6_0/bin/miniprot --trans -u -I --outs=0.95 -t 24 --gff results/hifiasm/v1/Elysia_chlorotica.asm.bp.p_ctg.fa mb_downloads/mollusca_odb12/refseq_db.faa.gz
+[M::main] Real time: 1006.197 sec; CPU: 21093.669 sec; Peak RSS: 18.694 GB

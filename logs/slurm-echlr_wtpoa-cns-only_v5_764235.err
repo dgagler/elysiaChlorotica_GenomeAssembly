@@ -1,0 +1,10 @@
+--
+-- total memory      263978124.0 kB
+-- available         248527160.0 kB
+-- 64 cores
+-- Starting program: wtpoa-cns -t 32 -i results/wtdbg2/v5/echlr_wtdbg2_v5.ctg.lay.gz -fo results/wtdbg2/v5/echlr_wtdbg2_v5.ctg.fa
+-- pid                   1751481
+-- date         Mon Dec 21 10:51:06 2026
+--
+Cannot open file for read: results/wtdbg2/v5/echlr_wtdbg2_v5.ctg.lay.gz
+No such file or directory

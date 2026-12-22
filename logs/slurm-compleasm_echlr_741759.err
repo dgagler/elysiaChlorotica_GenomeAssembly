@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/bin/compleasm", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/lib/python3.13/site-packages/compleasm.py", line 2419, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/lib/python3.13/site-packages/compleasm.py", line 2260, in run
+    hmmsearch_execute_command = ckdh.check_hmmsearch()
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/lib/python3.13/site-packages/compleasm.py", line 2077, in check_hmmsearch
+    raise Exception("Command {} is not executable".format(self.cmd))
+Exception: Command /nas4/dgagler/2_HIFI_ASSEMBLY/pkgs/hmmer-3.4-h7d74f8d_5/bin/hmmsearch is not executable

@@ -1,0 +1,18 @@
+[ERROR][1;31m failed to open/build the index[0m
+Traceback (most recent call last):
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/bin/compleasm", line 10, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/lib/python3.13/site-packages/compleasm.py", line 2419, in main
+    args.func(args)
+    ~~~~~~~~~^^^^^^
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/lib/python3.13/site-packages/compleasm.py", line 2296, in run
+    mr.Run()
+    ~~~~~~^^
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/lib/python3.13/site-packages/compleasm.py", line 1763, in Run
+    miniprot_output_path = self.miniprot_runner.run_miniprot(self.assembly_path,
+                                                             lineage_filepath,
+                                                             alignment_output_dir)
+  File "/nas4/dgagler/0_BULK_RNA/envs/compleasm/lib/python3.13/site-packages/compleasm.py", line 301, in run_miniprot
+    raise Exception("miniprot exited with non-zero exit code: {}".format(exitcode))
+Exception: miniprot exited with non-zero exit code: 1

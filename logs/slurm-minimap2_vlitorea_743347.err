@@ -1,0 +1,68 @@
+[M::mm_idx_gen::0.037*0.16] collected minimizers
+[M::mm_idx_gen::0.048*0.23] sorted minimizers
+[M::main::0.048*0.23] loaded/built the index for 1 target sequence(s)
+[M::mm_mapopt_update::0.049*0.23] mid_occ = 50
+[M::mm_idx_stat] kmer size: 19; skip: 19; is_hpc: 0; #seq: 1
+[M::mm_idx_stat::0.049*0.24] distinct minimizers: 10977 (95.23% are singletons); average occurrences: 1.051; average spacing: 10.002; total length: 115341
+[M::worker_pipeline::13.074*1.85] mapped 53588 sequences
+[M::worker_pipeline::20.529*2.06] mapped 53605 sequences
+[M::worker_pipeline::32.338*1.89] mapped 53841 sequences
+[M::worker_pipeline::39.976*2.03] mapped 53661 sequences
+[M::worker_pipeline::46.613*2.12] mapped 53846 sequences
+[M::worker_pipeline::54.642*2.12] mapped 53832 sequences
+[M::worker_pipeline::70.886*2.06] mapped 53909 sequences
+[M::worker_pipeline::75.363*2.13] mapped 54034 sequences
+[M::worker_pipeline::101.253*2.36] mapped 53608 sequences
+[M::worker_pipeline::105.322*2.41] mapped 54168 sequences
+[M::worker_pipeline::110.750*2.48] mapped 54208 sequences
+[M::worker_pipeline::115.254*2.52] mapped 53954 sequences
+[M::worker_pipeline::124.062*2.54] mapped 54312 sequences
+[M::worker_pipeline::128.655*2.58] mapped 54365 sequences
+[M::worker_pipeline::163.373*2.70] mapped 54341 sequences
+[M::worker_pipeline::172.544*2.75] mapped 54590 sequences
+[M::worker_pipeline::177.517*2.78] mapped 55069 sequences
+[M::worker_pipeline::194.553*2.82] mapped 54719 sequences
+[M::worker_pipeline::199.798*2.85] mapped 55025 sequences
+[M::worker_pipeline::204.214*2.87] mapped 55030 sequences
+[M::worker_pipeline::209.212*2.90] mapped 55229 sequences
+[M::worker_pipeline::223.372*2.93] mapped 55133 sequences
+[M::worker_pipeline::228.160*2.95] mapped 55354 sequences
+[M::worker_pipeline::247.261*2.97] mapped 55505 sequences
+[M::worker_pipeline::251.184*2.98] mapped 55495 sequences
+[M::worker_pipeline::261.521*3.00] mapped 55530 sequences
+[M::worker_pipeline::265.742*3.00] mapped 55838 sequences
+[M::worker_pipeline::288.237*2.99] mapped 55989 sequences
+[M::worker_pipeline::295.692*3.01] mapped 55885 sequences
+[M::worker_pipeline::300.049*3.02] mapped 56052 sequences
+[M::worker_pipeline::320.879*3.03] mapped 56164 sequences
+[M::worker_pipeline::325.406*3.04] mapped 56378 sequences
+[M::worker_pipeline::342.536*3.06] mapped 56307 sequences
+[M::worker_pipeline::370.978*3.07] mapped 56474 sequences
+[M::worker_pipeline::375.277*3.07] mapped 56961 sequences
+[M::worker_pipeline::380.463*3.08] mapped 57170 sequences
+[M::worker_pipeline::404.662*3.09] mapped 56697 sequences
+[M::worker_pipeline::410.013*3.10] mapped 57854 sequences
+[M::worker_pipeline::414.500*3.11] mapped 58091 sequences
+[M::worker_pipeline::488.612*3.10] mapped 57542 sequences
+[M::worker_pipeline::496.186*3.11] mapped 58324 sequences
+[M::worker_pipeline::502.836*3.12] mapped 58257 sequences
+[M::worker_pipeline::527.263*3.12] mapped 58271 sequences
+[M::worker_pipeline::598.876*3.12] mapped 58760 sequences
+[M::worker_pipeline::648.159*3.11] mapped 58733 sequences
+[M::worker_pipeline::664.323*3.12] mapped 59893 sequences
+[M::worker_pipeline::680.800*3.12] mapped 59861 sequences
+[M::worker_pipeline::709.929*3.12] mapped 59564 sequences
+[M::worker_pipeline::768.770*3.12] mapped 59078 sequences
+[M::worker_pipeline::772.569*3.12] mapped 57039 sequences
+[M::worker_pipeline::777.482*3.13] mapped 55868 sequences
+[M::worker_pipeline::783.075*3.13] mapped 53138 sequences
+[M::worker_pipeline::791.554*3.14] mapped 53288 sequences
+[M::worker_pipeline::804.411*3.14] mapped 54039 sequences
+[M::worker_pipeline::813.174*3.15] mapped 54724 sequences
+[M::worker_pipeline::825.435*3.15] mapped 55421 sequences
+[M::worker_pipeline::848.240*3.15] mapped 56671 sequences
+[M::worker_pipeline::881.309*3.15] mapped 58173 sequences
+[M::worker_pipeline::895.742*3.15] mapped 29700 sequences
+[M::main] Version: 2.31-r1302
+[M::main] CMD: minimap2 -ax map-hifi references/vlitorea_2008/vlitorea_chloroplast_genome.fna raw_data/ECAP-11_HiFi_merged.fastq.gz
+[M::main] Real time: 895.774 sec; CPU: 2819.775 sec; Peak RSS: 3.430 GB

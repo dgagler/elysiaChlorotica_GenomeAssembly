@@ -1,0 +1,20 @@
+Searching for miniprot in the path where compleasm.py is located
+Searching for miniprot in the current execution path
+miniprot execute command:
+ /nas4/dgagler/2_HIFI_ASSEMBLY/pkgs/miniprot-0.18-h577a1d6_0/bin/miniprot
+Warning: cannot reach https://busco-data.ezlab.org/v5/data/file_versions.tsv.hash, using cached file_versions.tsv
+lineage: mollusca_odb12
+hmmsearch execute command:
+ /nas4/dgagler/0_BULK_RNA/envs/compleasm/bin/hmmsearch
+
+S:20.56%, 909
+D:76.77%, 3394
+F:1.92%, 85
+I:0.02%, 1
+M:0.72%, 32
+N:4421
+
+## Download lineage: 0.00(s)
+## Run miniprot: 1146.19(s)
+## Analyze miniprot: 659.75(s)
+## Total runtime: 1805.95(s)
